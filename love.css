@@ -1,0 +1,50 @@
+h1{
+  color: black;
+  font-size: 16px;
+  font-family:verdana;
+  font-size: 90px;
+  text-align: center;
+  background-color: yellow;
+  font-style: italic;
+  font-weight: 700;
+  border: 5px solid lightslategray;
+  padding: 25px 50px;
+  margin: 100px;
+  background-color: lightblue;
+ }
+
+body{
+      background-color: aqua;
+      font-style: inherit; 
+      font-size: 30px;
+}
+ol{
+      font-style: unset;
+     list-style-type: decimal;
+     color: black;
+}
+.block {
+      display: square;
+      height: 20%;
+      border: no-boder;
+      background-color: brown;
+      color: darkgreen;
+      font-size: 25px;
+      text-align: center;
+
+}
+input,textarea {
+      width: 400px;
+      margin-top: 10px;
+      margin-bottom: 30px;
+      padding: 20px;
+      font-size: 18px;
+}
+.submit {
+      background-color: darkkhaki;
+      color: black;
+}
+p{
+      padding: 80px 70px 20px 30px;
+      background-color: aquamarine;
+}
